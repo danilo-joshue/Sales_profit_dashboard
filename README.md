@@ -1,44 +1,56 @@
 # 📊 Sales and Profit Dashboard
 
-Este projeto apresenta um **dashboard interativo em Power BI** para análise de desempenho de vendas, margens de lucro e impacto dos descontos.  
-O modelo foi construído em **formato estrela**, garantindo relacionamentos limpos entre tabelas fato e dimensões.
+This project presents an **interactive dashboard in Power BI** for analyzing sales performance, profit margins, and the impact of discounts.
+
+The model was built in a **star schema**, ensuring clean relationships between fact tables and dimensions.
 
 ---
 
-## 🚀 Recursos
-- **KPIs principais**: Total Sales, Total Profit, Margin %, Year-over-Year Growth  
-- **Visuais**:  
-  - Gráfico de colunas: Vendas por mês  
-  - Gráfico de barras: Top 10 produtos  
-  - Gráfico de pizza: Segmentos de clientes  
-  - Mapa: Vendas por país  
-  - Tabela detalhada: Produtos × Lucro × Desconto  
+## 🚀 Features
+- **Key KPIs**: Total Sales, Total Profit, Margin %, Year-over-Year Growth
 
-- **Filtros (slicers)**: Data (Ano/Mês), Produto, Faixa de Desconto  
+- **Visuals**:
 
----
+- Column chart: Sales by month
 
-## 🎯 Objetivo
-Fornecer uma visão clara e profissional da performance comercial, permitindo:  
-- Identificação de oportunidades de crescimento  
-- Avaliação do impacto dos descontos na lucratividade  
-- Exploração dinâmica dos dados por meio de filtros interativos  
+- Bar chart: Top 10 products
+
+- Pie chart: Customer segments
+
+- Map: Sales by country
+
+- Detailed table: Products × Profit × Discount
+
+- **Filters (slicers)**: Date (Year/Month), Product, Discount Range
 
 ---
 
-## 🛠️ Como usar
-1. Baixe o arquivo `.pbix`.  
-2. Abra no **Power BI Desktop**.  
-3. Explore os KPIs, gráficos e tabelas utilizando os filtros disponíveis.  
+## 🎯 Objective
+To provide a clear and professional view of sales performance, allowing:
+
+- Identification of growth opportunities
+
+- Evaluation of the impact of discounts on profitability
+
+- Dynamic exploration of data through interactive filters
 
 ---
 
-## 📌 Tecnologias
-- Power BI Desktop  
-- Modelo Estrela (Star Schema)  
-- DAX para criação de medidas  
+## 🛠️ How to use
+1. Download the `.pbix` file.
+
+2. Open in **Power BI Desktop**.
+
+3. Explore the KPIs, charts, and tables using the available filters.
 
 ---
 
-## 👤 Autor
- **Danilo Joshue Ferreira de Oliveira Carvalho**.
+## 📌 Technologies
+- Power BI Desktop
+- Star Schema
+- DAX for creating measures
+
+---
+
+## 👤 Author
+**Danilo Joshue Ferreira de Oliveira Carvalho**.
